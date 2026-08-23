@@ -1,0 +1,3 @@
+pyunbrowser>=0.0.21
+# optional, only for the real LLM planner:
+# openai>=1.0
